@@ -1,0 +1,27 @@
+/**
+ * @name Bleach by ErapSs
+ * @author ErapSs
+ * @version auto updates
+ * @description Theme was created in generator https://vsthemes.org/generator/
+ * @source https://vsthemes.org/en/skins/discord/28082-bleach-by-erapss.html
+ * @authorLink https://vsthemes.org/user/ErapSs/
+ * @authorId 38666
+*/
+@import url(https://vsthemes.org/uploads/generator/client/BasicBackground.css);
+:root {
+    --transparencycolor: 0,0,0;
+    --transparencyalpha: 0.2;
+    --messagetransparency: 0.5;
+    --guildchanneltransparency: 0.2;
+    --memberlistransparency: 0;
+    --accentcolor: 54,149,179;
+    --background: url("https://vsthemes.org/uploads/posts/2021-03/1615137095_1582031666_top-anime_vsthemes_ru-16.webp");
+    --backdrop: rgba(0,0,0,0.2);
+    --backgroundblur: 0px;
+    --popoutblur: 0px;
+    --backdropblur: 0px;
+    --version1_0_5:none;
+    --backgroundsize: cover;
+    --popoutsize: cover;
+    --backdropsize: cover;
+}

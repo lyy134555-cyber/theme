@@ -1,0 +1,27 @@
+/**
+ * @name Sukuna - Jujutsu Kaisen
+ * @author Request
+ * @version auto updates
+ * @description Theme was created in generator https://vsthemes.org/generator/
+ * @source https://vsthemes.org/en/skins/discord/33113-martinxdsdasdas.html
+ * @authorLink https://vsthemes.org/user/Request/
+ * @authorId 2
+*/
+@import url(https://vsthemes.org/uploads/generator/client/BasicBackground.css);
+:root {
+    --transparencycolor: 16,13,21;
+    --transparencyalpha: 0.2;
+    --messagetransparency: 0.3;
+    --guildchanneltransparency: 0.2;
+    --memberlistransparency: 0;
+    --accentcolor: 110,78,154;
+    --background: url("https://vsthemes.org/uploads/posts/2021-05/1621963918_sakuna-de-jujutsu-kaisen-6718.webp");
+    --backdrop: rgba(0,0,0,0.2);
+    --backgroundblur: 0px;
+    --popoutblur: 0px;
+    --backdropblur: 0px;
+    --version1_0_5:none;
+    --backgroundsize: cover;
+    --popoutsize: cover;
+    --backdropsize: cover;
+}

@@ -1,0 +1,25 @@
+/**
+* @name 021zxc
+* @version 01
+* @description thx for using my theme
+* @author 021
+* @invite 021
+* @Source https://github.com/codedotspectra/themes
+* @website https://discord.gg/fAc42AQp
+*/
+@import url("https://codedotspectra.github.io/themes/themes-cores/neutron8.css");
+@import url('https://fonts.googleapis.com/css2?family=Grechen+Fuemen');
+:root {
+--themeColor1: #DCDCDCFF;
+--themeColor2: #000000FF;
+--customFont: 'Grechen Fuemen';
+--homeImage: url('https://i.imgur.com/6bTKQNW.jpg');
+--homeImageSize: cover;
+--backgroundColor: #0d0d0d;
+--backgroundImage: url('https://i.imgur.com/J52PfM4.gif');
+--backgroundPosition: center;
+--backgroundSize: contain;
+--backgroundRepeat: repeat;
+--backgroundBlur: 0px;
+--backgroundOpacity: 0.55;
+}
